@@ -1,5 +1,5 @@
+### Mecab × colab
 
-参考サイト
 - [colabratryでMecabを使えるようにする](https://qiita.com/pytry3g/items/897ae738b8fbd3ae7893)
 - [colabratryでNEologd辞書でMecabを使う](https://qiita.com/Naritoshi/items/8f55d7d5cce9ce414395)
 
