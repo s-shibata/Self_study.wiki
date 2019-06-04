@@ -1,3 +1,6 @@
+### ubuntuデゥアルブート
+- ubuntu × windows
+
 ### Mecab × colab
 
 - [colabratryでMecabを使えるようにする](https://qiita.com/pytry3g/items/897ae738b8fbd3ae7893)
