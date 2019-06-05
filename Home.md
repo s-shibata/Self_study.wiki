@@ -1,6 +1,7 @@
-### ubuntuデゥアルブート
-- ubuntu × windows
+### ubuntuデュアルブート
+- [ubuntu×windous](https://kuri-megane.hatenablog.jp/entry/2018/06/26/100000)
 
+### ROS
 ### Mecab × colab
 
 - [colabratryでMecabを使えるようにする](https://qiita.com/pytry3g/items/897ae738b8fbd3ae7893)
