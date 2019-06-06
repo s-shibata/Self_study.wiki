@@ -10,3 +10,5 @@
 ### rospackを使う
 example:
 `rospack find roscpp`
+
+### [kibetic用のワークスペースを作成](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
