@@ -13,6 +13,9 @@ example:
 
 ### [kinetic用のワークスペースを作成](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 - workspaceの作成
-`mkdir -p ~/catkin_ws/src`
-`cd ~/catkin_ws/src`
-`catkin_init_workspace`
+
+   `mkdir -p ~/catkin_ws/src`
+
+   `cd ~/catkin_ws/src`
+
+   `catkin_init_workspace`
